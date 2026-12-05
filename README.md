@@ -1,5 +1,11 @@
 <p align="center"><img src="docs/assets/skyforged-banner.svg" width="100%" alt="SkyForged — a browser-based UAV engineering workspace with build planning, RF tools and learning resources"></p>
 
+<!-- project-brief -->
+**UAV engineering / web tools** · `Browser-based educational workspace`
+
+Hardware planning and engineering reference tools; not flight approval.
+<!-- /project-brief -->
+
 <p align="center">
 <a href="#quick-start">Get started</a> ·
 <a href="#explore-the-workspace">Explore modules</a> ·
